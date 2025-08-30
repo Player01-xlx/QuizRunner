@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Fredoka:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Subway Surfers inspired color palette */
+    --background: 220 15% 8%;
+    --foreground: 50 100% 95%;
+    --card: 220 15% 12%;
+    --card-foreground: 50 100% 95%;
+    --popover: 220 15% 10%;
+    --popover-foreground: 50 100% 95%;
+    --primary: 35 100% 55%;
+    --primary-foreground: 220 15% 8%;
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 50 100% 95%;
+    --muted: 220 15% 18%;
+    --muted-foreground: 50 20% 70%;
+    --accent: 284 100% 65%;
+    --accent-foreground: 220 15% 8%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 50 100% 95%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 35 100% 55%;
+    --radius: 1rem;
+
+    /* Game specific colors */
+    --game-yellow: 45 100% 60%;
+    --game-orange: 25 100% 55%;
+    --game-blue: 210 100% 55%;
+    --game-green: 120 100% 40%;
+    --game-purple: 284 100% 65%;
+    --game-red: 0 85% 60%;
+  }
+
+  * {
+    @apply border-border;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground font-fredoka;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+
+  /* Custom fonts */
+  .font-fredoka-one {
+    font-family: 'Fredoka One', 'Comic Sans MS', cursive, sans-serif;
+  }
+
+  .font-fredoka {
+    font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+  }
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+  touch-action: none;
+  display: block;
+}
+
+/* Game UI Styles */
+.game-ui {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1000;
+  font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+}
+
+.game-ui * {
+  pointer-events: auto;
+}
+
+.game-ui .non-interactive {
+  pointer-events: none;
+}
+
+/* Subway Surfers-style button */
+.subway-button {
+  @apply px-6 py-3 rounded-2xl font-bold text-lg transition-all duration-200;
+  background: linear-gradient(145deg, hsl(var(--game-yellow)), hsl(var(--game-orange)));
+  color: hsl(var(--background));
+  border: 3px solid white;
+  box-shadow: 0 6px 0 #d4690a, 0 8px 20px rgba(0,0,0,0.3);
+  text-shadow: 1px 1px 0 rgba(0,0,0,0.3);
+  transform: translateY(0);
+}
+
+.subway-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 #d4690a, 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.subway-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #d4690a, 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.subway-button.secondary {
+  background: linear-gradient(145deg, hsl(var(--game-blue)), hsl(var(--game-purple)));
+  box-shadow: 0 6px 0 #4338ca, 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.subway-button.secondary:hover {
+  box-shadow: 0 8px 0 #4338ca, 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.subway-button.secondary:active {
+  box-shadow: 0 2px 0 #4338ca, 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Quiz choice buttons */
+.quiz-choice {
+  @apply p-4 rounded-xl font-semibold text-base transition-all duration-150;
+  background: linear-gradient(145deg, rgba(255,255,255,0.9), rgba(255,255,255,0.8));
+  color: hsl(var(--background));
+  border: 2px solid white;
+  box-shadow: 0 4px 0 rgba(0,0,0,0.2), 0 6px 15px rgba(0,0,0,0.2);
+  text-shadow: none;
+}
+
+.quiz-choice:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 rgba(0,0,0,0.2), 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.quiz-choice.correct {
+  background: linear-gradient(145deg, hsl(var(--game-green)), #22c55e);
+  color: white;
+  text-shadow: 1px 1px 0 rgba(0,0,0,0.3);
+}
+
+.quiz-choice.incorrect {
+  background: linear-gradient(145deg, hsl(var(--game-red)), #ef4444);
+  color: white;
+  text-shadow: 1px 1px 0 rgba(0,0,0,0.3);
+}
+
+/* Touch controls */
+.touch-control {
+  position: fixed;
+  background: rgba(255,255,255,0.2);
+  border: 2px solid rgba(255,255,255,0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.touch-control:active {
+  background: rgba(255,255,255,0.4);
+  transform: scale(0.95);
+}
+
+/* Score and UI elements */
+.score-display {
+  background: linear-gradient(145deg, rgba(0,0,0,0.8), rgba(0,0,0,0.6));
+  border: 2px solid white;
+  border-radius: 1rem;
+  color: white;
+  font-weight: bold;
+  text-shadow: 1px 1px 0 rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+}
+
+/* Animations */
+@keyframes bounce-in {
+  0% { transform: scale(0) rotate(180deg); opacity: 0; }
+  50% { transform: scale(1.2) rotate(90deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes slide-in-bottom {
+  0% { transform: translateY(100%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255,255,255,0.3); }
+  50% { box-shadow: 0 0 40px rgba(255,255,255,0.6); }
+}
+
+.animate-bounce-in {
+  animation: bounce-in 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.animate-slide-in-bottom {
+  animation: slide-in-bottom 0.5s ease-out;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+/* Utility classes */
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.glass-effect {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px currentColor;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .subway-button {
+    @apply px-4 py-2 text-base;
+  }
+  
+  .quiz-choice {
+    @apply p-3 text-sm;
+  }
+}

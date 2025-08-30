@@ -1,0 +1,307 @@
+import { QuizPack, Question } from "../types/quiz";
+
+// Default quiz questions that come with the game
+const generalQuestions: Question[] = [
+  {
+    id: "gen_1",
+    question: "What is the capital of France?",
+    answers: ["London", "Berlin", "Paris", "Madrid"],
+    correctAnswer: 2,
+    difficulty: "easy",
+    category: "geography",
+    explanation: "Paris has been the capital of France since 508 AD.",
+  },
+  {
+    id: "gen_2", 
+    question: "Which planet is known as the Red Planet?",
+    answers: ["Venus", "Mars", "Jupiter", "Saturn"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "science",
+    explanation: "Mars appears red due to iron oxide (rust) on its surface.",
+  },
+  {
+    id: "gen_3",
+    question: "What is 7 × 8?",
+    answers: ["54", "56", "58", "64"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "math",
+  },
+  {
+    id: "gen_4",
+    question: "Who wrote 'Romeo and Juliet'?",
+    answers: ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+    correctAnswer: 1,
+    difficulty: "medium",
+    category: "general",
+    explanation: "William Shakespeare wrote this famous tragedy around 1594-1596.",
+  },
+  {
+    id: "gen_5",
+    question: "What is the largest ocean on Earth?",
+    answers: ["Atlantic", "Indian", "Arctic", "Pacific"],
+    correctAnswer: 3,
+    difficulty: "easy",
+    category: "geography",
+  },
+];
+
+const scienceQuestions: Question[] = [
+  {
+    id: "sci_1",
+    question: "What is the chemical symbol for gold?",
+    answers: ["Go", "Gd", "Au", "Ag"],
+    correctAnswer: 2,
+    difficulty: "medium",
+    category: "science",
+    explanation: "Au comes from the Latin word 'aurum' meaning gold.",
+  },
+  {
+    id: "sci_2",
+    question: "How many bones are in an adult human body?",
+    answers: ["206", "208", "210", "212"],
+    correctAnswer: 0,
+    difficulty: "medium",
+    category: "science",
+  },
+  {
+    id: "sci_3",
+    question: "What is the speed of light in a vacuum?",
+    answers: ["299,792,458 m/s", "300,000,000 m/s", "298,000,000 m/s", "301,000,000 m/s"],
+    correctAnswer: 0,
+    difficulty: "hard",
+    category: "science",
+    explanation: "This is a fundamental constant in physics.",
+  },
+  {
+    id: "sci_4",
+    question: "Which gas makes up about 78% of Earth's atmosphere?",
+    answers: ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+    correctAnswer: 1,
+    difficulty: "medium",
+    category: "science",
+  },
+  {
+    id: "sci_5",
+    question: "What is the smallest unit of matter?",
+    answers: ["Molecule", "Atom", "Proton", "Electron"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "science",
+  },
+];
+
+const historyQuestions: Question[] = [
+  {
+    id: "hist_1",
+    question: "In which year did World War II end?",
+    answers: ["1944", "1945", "1946", "1947"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "history",
+  },
+  {
+    id: "hist_2",
+    question: "Who was the first President of the United States?",
+    answers: ["Thomas Jefferson", "John Adams", "George Washington", "Benjamin Franklin"],
+    correctAnswer: 2,
+    difficulty: "easy",
+    category: "history",
+  },
+  {
+    id: "hist_3",
+    question: "Which ancient wonder of the world was located in Alexandria?",
+    answers: ["Hanging Gardens", "Lighthouse", "Colossus", "Mausoleum"],
+    correctAnswer: 1,
+    difficulty: "hard",
+    category: "history",
+    explanation: "The Lighthouse of Alexandria was one of the Seven Wonders of the Ancient World.",
+  },
+  {
+    id: "hist_4",
+    question: "The Renaissance began in which country?",
+    answers: ["France", "England", "Italy", "Spain"],
+    correctAnswer: 2,
+    difficulty: "medium",
+    category: "history",
+  },
+  {
+    id: "hist_5",
+    question: "Which empire was ruled by Julius Caesar?",
+    answers: ["Greek Empire", "Roman Empire", "Byzantine Empire", "Persian Empire"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "history",
+  },
+];
+
+const mathQuestions: Question[] = [
+  {
+    id: "math_1",
+    question: "What is the square root of 144?",
+    answers: ["11", "12", "13", "14"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "math",
+  },
+  {
+    id: "math_2",
+    question: "What is 15% of 200?",
+    answers: ["25", "30", "35", "40"],
+    correctAnswer: 1,
+    difficulty: "medium",
+    category: "math",
+  },
+  {
+    id: "math_3",
+    question: "If a triangle has angles of 60°, 60°, and x°, what is x?",
+    answers: ["30°", "45°", "60°", "90°"],
+    correctAnswer: 2,
+    difficulty: "medium",
+    category: "math",
+    explanation: "The sum of angles in a triangle is always 180°.",
+  },
+  {
+    id: "math_4",
+    question: "What is 2³?",
+    answers: ["6", "8", "9", "12"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "math",
+  },
+  {
+    id: "math_5",
+    question: "What is the value of π (pi) rounded to 2 decimal places?",
+    answers: ["3.14", "3.15", "3.16", "3.17"],
+    correctAnswer: 0,
+    difficulty: "easy",
+    category: "math",
+  },
+];
+
+const entertainmentQuestions: Question[] = [
+  {
+    id: "ent_1",
+    question: "Which movie features the character 'Luke Skywalker'?",
+    answers: ["Star Trek", "Star Wars", "Guardians of the Galaxy", "Avatar"],
+    correctAnswer: 1,
+    difficulty: "easy",
+    category: "entertainment",
+  },
+  {
+    id: "ent_2",
+    question: "Who composed 'The Four Seasons'?",
+    answers: ["Mozart", "Beethoven", "Vivaldi", "Bach"],
+    correctAnswer: 2,
+    difficulty: "medium",
+    category: "entertainment",
+  },
+  {
+    id: "ent_3",
+    question: "Which TV show features the character 'Sherlock Holmes' in modern day London?",
+    answers: ["Elementary", "Sherlock", "The Mentalist", "Criminal Minds"],
+    correctAnswer: 1,
+    difficulty: "medium",
+    category: "entertainment",
+  },
+  {
+    id: "ent_4",
+    question: "What is the highest-grossing film of all time (as of 2023)?",
+    answers: ["Titanic", "Avatar", "Avengers: Endgame", "Avatar: The Way of Water"],
+    correctAnswer: 1,
+    difficulty: "hard",
+    category: "entertainment",
+  },
+  {
+    id: "ent_5",
+    question: "Which band performed the song 'Bohemian Rhapsody'?",
+    answers: ["The Beatles", "Led Zeppelin", "Queen", "The Rolling Stones"],
+    correctAnswer: 2,
+    difficulty: "easy",
+    category: "entertainment",
+  },
+];
+
+// Create default quiz packs
+export const DEFAULT_QUIZ_PACKS: QuizPack[] = [
+  {
+    id: "default_general",
+    name: "General Knowledge Starter",
+    description: "A mix of basic questions to get you started",
+    author: "Quiz Dash Team",
+    createdAt: Date.now(),
+    category: "general",
+    difficulty: "mixed",
+    questions: generalQuestions,
+    isCustom: false,
+    tags: ["general", "starter", "mixed"],
+    rating: 4.5,
+    downloads: 0,
+  },
+  {
+    id: "default_science",
+    name: "Science Fundamentals",
+    description: "Basic science questions covering physics, chemistry, and biology",
+    author: "Quiz Dash Team", 
+    createdAt: Date.now(),
+    category: "science",
+    difficulty: "mixed",
+    questions: scienceQuestions,
+    isCustom: false,
+    tags: ["science", "physics", "chemistry", "biology"],
+    rating: 4.7,
+    downloads: 0,
+  },
+  {
+    id: "default_history",
+    name: "History Highlights",
+    description: "Important historical events and figures",
+    author: "Quiz Dash Team",
+    createdAt: Date.now(),
+    category: "history", 
+    difficulty: "mixed",
+    questions: historyQuestions,
+    isCustom: false,
+    tags: ["history", "world history", "events"],
+    rating: 4.3,
+    downloads: 0,
+  },
+  {
+    id: "default_math",
+    name: "Math Basics",
+    description: "Essential mathematics questions",
+    author: "Quiz Dash Team",
+    createdAt: Date.now(),
+    category: "math",
+    difficulty: "mixed", 
+    questions: mathQuestions,
+    isCustom: false,
+    tags: ["math", "numbers", "calculations"],
+    rating: 4.4,
+    downloads: 0,
+  },
+  {
+    id: "default_entertainment",
+    name: "Pop Culture & Entertainment",
+    description: "Movies, music, TV shows and more",
+    author: "Quiz Dash Team",
+    createdAt: Date.now(),
+    category: "entertainment",
+    difficulty: "mixed",
+    questions: entertainmentQuestions,
+    isCustom: false,
+    tags: ["entertainment", "movies", "music", "tv"],
+    rating: 4.6,
+    downloads: 0,
+  },
+];
+
+// Initialize default packs in quiz store
+export function initializeDefaultQuizzes() {
+  const stored = localStorage.getItem('quizDash_quizPacks');
+  
+  if (!stored || JSON.parse(stored).length === 0) {
+    localStorage.setItem('quizDash_quizPacks', JSON.stringify(DEFAULT_QUIZ_PACKS));
+  }
+}
