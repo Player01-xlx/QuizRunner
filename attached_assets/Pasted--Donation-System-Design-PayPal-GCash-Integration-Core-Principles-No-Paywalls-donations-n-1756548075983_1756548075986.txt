@@ -1,0 +1,106 @@
+💸 Donation System Design (PayPal & GCash Integration)
+🎯 Core Principles
+
+No Paywalls – donations never block gameplay. Everything is playable for free.
+
+Psychological Pull – players feel emotionally rewarded for donating, not pressured.
+
+Visible Value – donations unlock thank-you perks, not just abstract support.
+
+Frictionless Payments – simple click → copy number/link → donate via PayPal or GCash.
+
+🎁 Donation Hooks (Why Players Donate)
+
+Gratitude Popup After Fun Sessions
+
+Example: “🔥 You just set a new record! Want to help us keep improving Quiz Dash? Donate here ❤️”
+
+Donation = Cosmetic Rewards
+
+Special skins, effects, or badges only for supporters.
+
+Leaderboard Recognition
+
+“Supporter Star” icon next to donor profiles (locally stored).
+
+Exclusive Quiz Packs
+
+Fun trivia sets unlocked by donations (but not pay-to-win).
+
+Personalized Thank You Notes
+
+Small popup like: “💖 Thanks for supporting us! You’re keeping Quiz Dash alive.”
+
+🛠️ Donation Implementation Without Login
+
+Donation Menu in Settings
+
+Buttons:
+
+“Donate via PayPal” → opens pre-filled payment link to your PayPal with +639613777353.
+
+“Donate via GCash” → copies number 09613777353 to clipboard with instructions.
+
+QR Code Option
+
+Show QR codes for PayPal & GCash (easy scan from mobile).
+
+Offline Receipt System
+
+After donating, player clicks “I Donated” → unlocks supporter perks locally.
+
+(No need to verify externally — it runs on trust and goodwill).
+
+🔮 Psychological Nudges (Dark but Ethical)
+
+Progressive Gratitude:
+
+First donation: “You’re amazing! 💖”
+
+Second donation: “You’re officially a Quiz Dash Hero 🏆.”
+
+Third donation: “Legendary Supporter ✨.”
+
+Supporter-Only Milestone Rewards:
+
+Extra effects when hitting streaks (golden trail, supporter badge).
+
+Soft Guilt Reminder:
+
+After 10+ hours played: “You’ve had so much fun! ☺️ Consider donating to keep us going.”
+
+Donation Meter:
+
+Shows “Community Support Goal” — fills up when people donate (even if just symbolic for the individual player).
+
+🌍 Placement Strategy (Where to Show Donation Option)
+
+Home Screen Button – small heart icon.
+
+Pause Menu – “Support Us 💖.”
+
+After Game Over (Streaks/High Scores) – emotional moments where gratitude is strongest.
+
+Settings – permanent, discreet option.
+
+🏆 Supporter-Only Cosmetic Examples
+
+Exclusive runner skins (gold/diamond outfits).
+
+Glowing trails that say “Supporter.”
+
+Quiz card backgrounds with donor badges.
+
+Unique death/retry animations (“Supporter Revives With Style”).
+
+Donor-only pet companions (tiny owl, glowing brain, cute bot).
+
+✅ Result: Players feel the urge to donate, not because they’re forced, but because:
+
+They’ve invested time and fun.
+
+They want recognition (badges, cosmetics).
+
+The donation prompts appear at emotionally powerful times (after wins, after hours of play).
+
+Payment is frictionless via PayPal/GCash (numbers/QRs provided).

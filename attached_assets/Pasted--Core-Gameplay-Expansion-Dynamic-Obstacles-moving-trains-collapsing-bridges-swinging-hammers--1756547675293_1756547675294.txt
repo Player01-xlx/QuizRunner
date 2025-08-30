@@ -1,0 +1,117 @@
+🎮 Core Gameplay Expansion
+
+Dynamic Obstacles: moving trains, collapsing bridges, swinging hammers, surprise holes.
+
+Environment Variety: city, jungle, desert, space, underwater — each with unique quiz themes.
+
+Adaptive Quizzing: difficulty scaling based on player performance. (e.g. streaks unlock harder/faster questions).
+
+Power-Ups on Quiz Choices: certain correct answers grant temporary boosts (invincibility, coin magnet, double jump).
+
+Hazard Lanes: wrong answers don’t just slow you, they may trap you in a “dead-end obstacle lane.”
+
+Combo Chain System: string multiple correct answers in a row to build multipliers.
+
+💰 Economy & Progression
+
+Virtual Currencies:
+
+Coins = common currency for skins/power-ups.
+
+Gems/Stars = premium currency for rare items.
+
+Upgradeable Abilities:
+
+Quiz Reaction Time (more time to read/answer).
+
+Speed Boost (longer duration of correct-answer boosts).
+
+Magnet Range, Shield Duration, etc.
+
+Character Progression Tree: unlock special abilities for each runner (e.g., one gets bonus quiz points, another gets faster recovery from mistakes).
+
+Streak Rewards: longer streaks = exponentially greater rewards.
+
+Prestige System: after maxing out, reset progress for permanent bonuses.
+
+🎨 Customization & Cosmetics
+
+Skins & Outfits: unlockable by playing, events, or quizzes.
+
+Custom Runner Animations: victory dances, taunts.
+
+Trail Effects: glowing footsteps, lightning, rainbow.
+
+Quiz Themes: change quiz box appearance (sci-fi, fantasy scroll, chalkboard).
+
+Environment Skins: customize the game’s look (night mode, neon cyberpunk, retro 8-bit).
+
+🧠 Quiz & Learning Systems
+
+Custom Quiz Builder: players create quizzes with questions, images, or sounds.
+
+Community Quiz Library: browse, rate, and play quizzes made by others.
+
+Quiz Categories & Tags: Science, Math, History, Pop Culture, Gaming, etc.
+
+Timed Quiz Events: limited-time themed quizzes (e.g., Halloween Quiz Run).
+
+Boss Quizzes: bigger, harder quizzes that unlock rewards when beaten.
+
+Challenge Mode: play only on quiz difficulty (obstacles secondary).
+
+🌍 Social & Multiplayer
+
+Ghost Runs: race against other players’ past performances.
+
+Live Multiplayer: head-to-head quiz races where correct answers give speed boosts.
+
+Co-op Mode: two players working together to answer quiz questions while avoiding obstacles.
+
+Global Leaderboards: daily, weekly, all-time rankings.
+
+Friends System: challenge friends’ high scores or shared quizzes.
+
+Clans/Groups: players can form quiz clubs, compete in team challenges.
+
+🎁 Engagement & Retention
+
+Daily Quests: e.g., “Answer 20 questions correctly” or “Run 5,000m.”
+
+Weekly Challenges: big milestones (beat 10 custom quizzes, collect 1,000 coins).
+
+Login Streak Rewards: escalating daily bonuses.
+
+Season Pass System: unlock cosmetics, boosts, and quiz packs over time.
+
+Mystery Boxes / Loot Drops: random rewards during runs.
+
+Limited-Time Events: holidays, collaborations (e.g., Science Week, History Month).
+
+🎵 Immersion & UX
+
+Dynamic Music: music tempo increases as player speed increases.
+
+Audio Feedback: announcer voices for right/wrong answers.
+
+Environmental Soundscapes: jungle noises, city traffic, space echoes.
+
+Haptic Feedback: phone vibrations for collisions, streak bonuses.
+
+Adaptive UI: clean HUD that changes color when in “streak mode” or near death.
+
+📊 Data, Analytics & Persistence
+
+Detailed Performance Stats: average reaction time, accuracy %, best streak.
+
+Personal Quiz Analytics: shows which topics you’re strongest/weakest in.
+
+Achievements/Trophies: hundreds of goals to hit (casual and hardcore).
+
+Save System:
+
+Local JSON saves.
+
+Optional cloud save for multi-device play.
+
+Offline Mode: can play solo quizzes without internet.

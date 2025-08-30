@@ -1,0 +1,149 @@
+🎮 Game Concept: Quiz Dash
+
+A high-speed endless runner powered by knowledge.
+
+🧩 Core Gameplay Loop
+
+Endless Runner Foundation (like Subway Surfers)
+
+Player automatically runs forward.
+
+Lanes (Left / Middle / Right).
+
+Swipe or arrow keys to switch lanes, jump, or slide.
+
+Obstacles appear (trains, barriers, pits, enemies).
+
+Quiz Integration
+
+At certain intervals, a quiz popup appears mid-run (the runner doesn’t stop, but the environment slows down).
+
+Choices (2–4 options) appear on the lanes ahead.
+
+Player must run into the correct lane/option.
+
+Correct answer = speed boost, bonus coins, temporary invincibility.
+
+Wrong answer = slowdown, stumble, health loss, or extra obstacles.
+
+⚡ Progression Mechanics
+
+Speed Scaling
+
+Every correct answer gradually increases the base speed.
+
+Wrong answers slow you down slightly (but never reset speed fully).
+
+After milestones, the difficulty increases (faster spawns, harder questions).
+
+Milestones
+
+Reach certain scores / distances to trigger milestones:
+
+Streak Rewards: 5 correct answers in a row = coin multiplier.
+
+Boss Quiz: A giant question with 4 obstacles blocking wrong answers.
+
+Theme Shift: Environments change (city → jungle → space).
+
+Dynamic Difficulty
+
+Questions adapt to your level (easy → medium → hard).
+
+The faster you go, the tougher the quiz questions.
+
+💰 Economy & Rewards
+
+Score System
+
+Distance traveled + Correct Answers + Combo Multipliers.
+
+Coins/Gems
+
+Collect during the run.
+
+Extra bonus for streaks of correct answers.
+
+Shop
+
+Skins & Outfits (characters, costumes).
+
+Power-Ups:
+
+Magnet (attracts coins).
+
+Shield (invincibility).
+
+Double Coins.
+
+Brain Boost (extra time to answer).
+
+Unlockable Maps: New quiz worlds (city, desert, fantasy, cyberpunk).
+
+Daily Rewards
+
+Streak-based login rewards.
+
+Bonus quizzes for free gems.
+
+🎁 Engagement & Replayability
+
+Quiz Customization
+
+Players can create their own quizzes (title, theme, questions, answers).
+
+Share quiz “maps” with friends.
+
+Compete in community-made quizzes.
+
+Social Features
+
+Leaderboards (distance, highest streak, quiz mastery).
+
+Multiplayer mode: race against others, where answering faster gives boosts.
+
+Achievements
+
+“100 Correct Answers in a Row.”
+
+“Reach 100,000 Score.”
+
+“Create 10 Custom Quizzes.”
+
+🧠 Psychology & Motivation
+
+Flow State Design
+
+Simple controls + scaling difficulty = high engagement.
+
+Knowledge mastery feels like power progression.
+
+Seduction & Retention Hooks
+
+Skinner Box Rewards: random bonus chests for long streaks.
+
+Near-Miss Effect: even if you almost got the wrong lane, game praises you.
+
+Variable Rewards: loot boxes with skins/power-ups.
+
+Four Color Psychology (Surrounded by Idiots)
+
+Red (Competitive): Global leaderboards & PvP quiz races.
+
+Blue (Precise): Deep quiz stats & performance analytics.
+
+Green (Supportive): Co-op quizzes & shared challenges.
+
+Yellow (Creative): Quiz builder & custom themes.
+
+🌍 Extra Features
+
+Story Mode: Progress through levels tied to quizzes (history, science, math, pop culture).
+
+Event Modes: Timed quiz challenges with special rewards.
+
+Boss Battles: Giant “knowledge guardians” where you must answer rapid-fire questions while dodging obstacles.
+
+Educational Mode: Teachers/creators can make quizzes for classrooms, but still fun.
+
+Random Events: Surprise bonuses (coin rain, quiz vortex where every lane is correct but gives different bonuses).
